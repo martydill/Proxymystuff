@@ -1,8 +1,11 @@
 # Proxy My Stuff
 
-A lightweight Go reverse proxy and traffic inspector. Here's an example of pointing Claude Code at it:
+A lightweight Go reverse proxy and traffic inspector. Point any client at it and inspect every request and response — headers, bodies, status codes and timings — in a live web UI with light and dark themes.
 
-<img width="1277" height="801" alt="image" src="https://github.com/user-attachments/assets/09457917-6267-4294-8f2f-a529b7868bad" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/screenshot-dark.png">
+  <img alt="Proxymystuff traffic inspector showing a list of proxied requests and the details of a POST request" src="docs/screenshot-light.png">
+</picture>
 
 ## Running
 
